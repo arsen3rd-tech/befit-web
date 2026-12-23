@@ -35,13 +35,9 @@ Save, and the website updates. Anything left empty shows as a marked placeholder
 
 Keep the quotation marks and commas as they are; the site stops loading if one is missing.
 
-## Put it online
-In Terminal, from this folder:
+## The live website
+https://arsen3rd-tech.github.io/befit-web/
 
-```bash
-PATH="$PWD/.tools/node/bin:$PATH" npm run build
-```
+Every change pushed to the `main` branch on GitHub is published automatically within a few minutes.
 
-(In a fresh copy with Node.js installed, `npm run build` is enough.)
-
-Then upload the contents of the **dist** folder to any static web host.
+To host it elsewhere instead, set `siteUrl` in **business.json** to the new address, run `npm run build`, and upload the contents of the **dist** folder.

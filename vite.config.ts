@@ -6,7 +6,7 @@ import { fill, missing, readBusiness } from './site/content.ts';
 const root = new URL('./', import.meta.url);
 
 /** Fills the pages with shared parts (partials/) and your details (business.json). */
-const content = (): Plugin => ({
+const content = (base: string): Plugin => ({
   name: 'befit-content',
   configureServer(server) {
     server.watcher.add(fileURLToPath(new URL('business.json', root)));
@@ -20,7 +20,8 @@ const content = (): Plugin => ({
       const whole = html.replace(/<!--@([\w-]+)-->/g, (_, name: string) =>
         readFileSync(new URL(`partials/${name}.html`, root), 'utf8'),
       );
-      return fill(whole, readBusiness(root), ctx.path);
+      // Page links follow the site when it is hosted in a subfolder, as on GitHub Pages.
+      return fill(whole, readBusiness(root), ctx.path).replace(/(<a\b[^>]*?\shref=")\/(?!\/)/g, `$1${base}`);
     },
   },
   buildStart() {
@@ -29,14 +30,14 @@ const content = (): Plugin => ({
   },
   generateBundle() {
     const { siteUrl } = readBusiness(root);
-    const base = siteUrl.replace(/\/$/, '');
+    const site = siteUrl.replace(/\/$/, '');
     this.emitFile({
       type: 'asset',
       fileName: 'robots.txt',
-      source: `User-agent: *\nAllow: /\n${base ? `Sitemap: ${base}/sitemap.xml\n` : ''}`,
+      source: `User-agent: *\nAllow: /\n${site ? `Sitemap: ${site}/sitemap.xml\n` : ''}`,
     });
-    if (!base) return;
-    const urls = ['/', '/about/', '/contact/'].map((path) => `  <url><loc>${base}${path}</loc></url>`).join('\n');
+    if (!site) return;
+    const urls = ['/', '/about/', '/contact/'].map((path) => `  <url><loc>${site}${path}</loc></url>`).join('\n');
     this.emitFile({
       type: 'asset',
       fileName: 'sitemap.xml',
@@ -45,9 +46,13 @@ const content = (): Plugin => ({
   },
 });
 
+/** Set by the publishing workflow; "/" everywhere else. */
+const base = process.env.BASE_PATH ?? '/';
+
 export default defineConfig({
+  base,
   appType: 'mpa',
-  plugins: [content()],
+  plugins: [content(base)],
   build: {
     // Three.js is one large file; it loads after the page itself.
     chunkSizeWarningLimit: 850,

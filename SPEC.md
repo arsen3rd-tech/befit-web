@@ -3,8 +3,8 @@
 | Field | Value |
 | --- | --- |
 | Product | BeFit, a marketing website for a fitness center |
-| Version | 0.6.2 |
-| Status | Phases 1 to 5 done on this Mac. Before launch: real business details, hosting, and a check on real phones and other browsers |
+| Version | 0.7.0 |
+| Status | Online with placeholder details. Still open: real business details, and a check on real phones and other browsers |
 | Last updated | 2026-12-23 |
 | Project folder | `~/Desktop/BeFit Web` |
 
@@ -161,7 +161,7 @@ The About page shows the dumbbell and kettlebell, the Contact page the logo, and
 | Scroll animation | GSAP 3.15 with ScrollTrigger |
 | Models | glTF/GLB with Draco or Meshopt compression |
 | Textures | KTX2, with AVIF/WebP for photographs |
-| Hosting | Static hosting (provider to be decided) |
+| Hosting | GitHub Pages, at https://arsen3rd-tech.github.io/befit-web/; every push to `main` publishes automatically |
 
 ### 7.1 Asset sources
 
@@ -251,7 +251,7 @@ Tested in the Claude desktop app's built-in browser (Chromium) on an Apple M1 Pr
 | 1 | What are the center's address, hours and contacts? | Marked placeholders |
 | 2 | How should the contact form deliver messages? | Opens the visitor's email app once `email` is set in `business.json`; until then it says plainly that nothing was sent. A form service would be needed to send directly |
 | 3 | Which language or languages? | English |
-| 4 | Is there a domain and hosting provider? | Run locally |
+| 4 | Is there a custom domain? | GitHub Pages address (https://arsen3rd-tech.github.io/befit-web/) |
 | 5 | Are there real photos of the facility? | Licensed stock photography |
 | 6 | Is a logo drawn as SVG code by the AI assistant acceptable under the "no AI-generated media" rule? | Yes, as original vector design; otherwise a human designer supplies it |
 
@@ -268,3 +268,4 @@ Tested in the Claude desktop app's built-in browser (Chromium) on an Apple M1 Pr
 | 0.6.0 | 2026-12-23 | Smoother transitions through the dark; text reveals and page crossfades; 404 page; `business.json`; working contact form checks and email hand-off; search and sharing data; preview image and touch icon; `README.md` and `Start BeFit.command`; QA and fixes (§9.1) |
 | 0.6.1 | 2026-12-23 | Removed the flash of unstyled HTML when opening pages |
 | 0.6.2 | 2026-12-23 | Published the source code as a public GitHub repository; setup steps for a fresh copy added to `README.md` |
+| 0.7.0 | 2026-12-23 | Put online with GitHub Pages: automatic publishing, links that work in a subfolder, web address set in `business.json` |
