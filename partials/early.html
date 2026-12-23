@@ -1,0 +1,12 @@
+<meta name="color-scheme" content="dark" />
+    <style>html { background: #0a0b0a; }</style>
+    <link rel="preload" href="/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <script>
+      // Runs before the first paint, so the space for pinned 3D scenes is there from the start.
+      (function (root) {
+        root.classList.add('js');
+        var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!still && document.createElement('canvas').getContext('webgl2')) root.classList.add('motion');
+      })(document.documentElement);
+    </script>

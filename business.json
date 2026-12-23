@@ -1,0 +1,36 @@
+{
+  "siteUrl": "",
+  "address": "",
+  "mapLink": "",
+  "phone": "",
+  "email": "",
+  "hours": [
+    {
+      "days": "",
+      "time": ""
+    }
+  ],
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "youtube": "",
+    "tiktok": ""
+  },
+  "founded": "",
+  "story": "",
+  "facility": "",
+  "team": [
+    {
+      "name": "",
+      "role": ""
+    },
+    {
+      "name": "",
+      "role": ""
+    },
+    {
+      "name": "",
+      "role": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact the BeFit fitness center." />
+    <meta name="theme-color" content="#0a0b0a" />
+    <title>Contact Us | BeFit</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {{head}}
+    <!--@early-->
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <!--@header-->
+    <main id="content">
+      <section class="page-intro section">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow">Contact Us</p>
+            <h1>Say <span class="accent">hello.</span></h1>
+            <p class="lead">Ask about visiting, training or membership.</p>
+            <dl class="facts"><div><dt>Address</dt><dd>{{address}}</dd></div><div><dt>Hours</dt><dd>{{hours}}</dd></div><div><dt>Phone</dt><dd>{{phone}}</dd></div><div><dt>Email</dt><dd>{{email}}</dd></div></dl>
+            <div class="stage stage--small" data-scene="emblem" aria-hidden="true"><!--@mark--></div>
+          </div>
+          <form id="contact-form" class="form" data-email="{{emailRaw}}">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error" />
+              <p class="field__error" id="name-error"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" />
+              <p class="field__error" id="email-error"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required aria-describedby="message-error"></textarea>
+              <p class="field__error" id="message-error"></p>
+            </div>
+            <button class="button" type="submit">Send message</button>
+            <p class="form__note">{{formNote}}</p>
+            <p class="form__status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!--@footer-->
+  </body>
+</html>

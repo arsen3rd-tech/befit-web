@@ -1,0 +1,29 @@
+:root {
+  --color-bg: #0a0b0a;
+  --color-surface: #141714;
+  --color-line: #262b25;
+  --color-accent: #a8e063;
+  --color-accent-deep: #6fa83a;
+  --color-text: #f4f6f2;
+  --color-text-muted: #9ba398;
+
+  --font-sans: 'Manrope Variable', system-ui, sans-serif;
+  --text-sm: 0.875rem;
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --text-lg: clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem);
+  --text-h3: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem);
+  --text-h2: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
+  --text-h1: clamp(2.75rem, 1.5rem + 5.5vw, 6.5rem);
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-section: clamp(5rem, 12vw, 9rem);
+
+  --wrap: 76rem;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --radius: 1rem;
+  --header-h: 4.5rem;
+}

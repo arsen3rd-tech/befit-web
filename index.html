@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="BeFit fitness center: training, classes, equipment and nutrition." />
+    <meta name="theme-color" content="#0a0b0a" />
+    <title>BeFit | Fitness Center</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {{head}}
+    <!--@early-->
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <!--@header-->
+    <main id="content" data-story>
+      <section id="hero" class="hero">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow">BeFit Fitness Center</p>
+            <h1>Stronger starts <span class="accent">here.</span></h1>
+            <p class="lead">A focused place to train, with everything you need to build strength and keep going.</p>
+            <div class="actions">
+              <a class="button" href="/contact/">Get in touch</a>
+              <a class="button button--ghost" href="#features">Explore features</a>
+            </div>
+          </div>
+          <div class="stage" data-scene="emblem" aria-hidden="true"><!--@mark--></div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="wrap split split--reverse">
+          <div>
+            <p class="eyebrow">About Us</p>
+            <h2>Built around your progress</h2>
+            <p class="lead">BeFit is for people who want training to become part of life, whatever their starting point.</p>
+            {{founded}}
+            <a class="button button--ghost" href="/about/">Read more about us</a>
+          </div>
+          <div class="stage" data-scene="dumbbell" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section id="features" class="section features">
+        <div class="pinned pinned--long">
+          <div class="pinned__inner">
+            <div class="wrap split">
+              <div>
+                <p class="eyebrow">Our Features</p>
+                <h2>Everything in one place</h2>
+                <p class="lead">The tools, the space and the support to use them well.</p>
+              </div>
+              <div class="stage" data-scene="parade" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+        <div class="wrap">
+          <ul class="cards">
+            <li class="card"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 19v10M12 13v22M36 13v22M42 19v10M12 24h24"/></svg><h3>Training areas</h3><p>Room to lift, move and recover.</p></li>
+            <li class="card"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="14" r="6"/><path d="M12 40a12 12 0 0 1 24 0M8 22a4 4 0 1 0 .1 0M40 22a4 4 0 1 0 .1 0"/></svg><h3>Classes</h3><p>Coached sessions that keep you consistent.</p></li>
+            <li class="card"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 18v-4a7 7 0 0 1 14 0v4M17 18a14 14 0 1 0 14 0z"/></svg><h3>Equipment</h3><p>The tools for strength and conditioning.</p></li>
+            <li class="card"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 16h20l-3 26H17zM12 10h24v6H12zM20 5h8v5M16 27h16"/></svg><h3>Nutrition</h3><p>Fuel that supports the work you put in.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="protein" class="section protein">
+        <div class="pinned"><div class="pinned__inner">
+          <div class="wrap split">
+            <div>
+              <p class="eyebrow">Nutrition</p>
+              <h2>Mix. Train. <span class="accent">Recover.</span></h2>
+              <p class="lead">What you do after the session matters as much as the session.</p>
+            </div>
+            <div class="stage" data-scene="shaker" aria-hidden="true"></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section id="location" class="section">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow">Our Location</p>
+            <h2>Come and train</h2>
+            <dl class="facts"><div><dt>Address</dt><dd>{{address}}</dd></div><div><dt>Hours</dt><dd>{{hours}}</dd></div></dl>
+          </div>
+          <figure class="map">
+            <svg data-scene="map" viewBox="0 0 480 320" role="img" aria-label="Illustrative map placeholder with a location marker">
+              <g stroke="#262b25" stroke-width="10" fill="none"><path d="M-10 70H490M-10 215L490 175M95-10V330M330-10L300 330"/></g>
+              <g stroke="#262b25" stroke-width="3" fill="none"><path d="M-10 135H490M-10 280H490M200-10V330M420-10V330"/></g>
+              <circle cx="240" cy="160" r="46" fill="#a8e063" opacity="0.12"/>
+              <path d="M240 178c-14-15-21-25-21-35a21 21 0 0 1 42 0c0 10-7 20-21 35z" fill="#a8e063"/>
+              <circle cx="240" cy="143" r="8" fill="#0a0b0a"/>
+            </svg>
+            <figcaption>{{mapNote}}</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="contact" class="section band">
+        <div class="wrap">
+          <div class="stage stage--small stage--inline" data-scene="emblem" aria-hidden="true"><!--@mark--></div>
+          <p class="eyebrow">Contact Us</p>
+          <h2>Ready when you are</h2>
+          <p class="lead">Ask about visiting, training or membership.</p>
+          <div class="actions"><a class="button" href="/contact/">Contact BeFit</a></div>
+        </div>
+      </section>
+    </main>
+    <!--@footer-->
+  </body>
+</html>

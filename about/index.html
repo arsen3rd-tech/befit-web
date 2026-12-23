@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="About the BeFit fitness center, its values, team and facility." />
+    <meta name="theme-color" content="#0a0b0a" />
+    <title>About Us | BeFit</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {{head}}
+    <!--@early-->
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <!--@header-->
+    <main id="content">
+      <section class="page-intro">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow">About Us</p>
+            <h1>Train with <span class="accent">purpose.</span></h1>
+            <p class="lead">BeFit is for people who want training to become part of life, whatever their starting point.</p>
+            {{story}}
+          </div>
+          <div class="stage" data-scene="dumbbell" aria-hidden="true"><!--@mark--></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <h2>What we value</h2>
+          <ul class="cards">
+            <li class="card"><h3>Consistency</h3><p>Small sessions, repeated, change more than rare big efforts.</p></li>
+            <li class="card"><h3>Good form</h3><p>Moving well comes before moving heavy.</p></li>
+            <li class="card"><h3>Respect</h3><p>Every level of experience belongs on the floor.</p></li>
+          </ul>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <h2>Our team</h2>
+          <ul class="cards">
+            {{team}}
+          </ul>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap split">
+          <div>
+            <h2>The facility</h2>
+            {{facility}}
+            <a class="button" href="/contact/">Arrange a visit</a>
+          </div>
+          <div class="stage" data-scene="kettlebell" aria-hidden="true"></div>
+        </div>
+      </section>
+    </main>
+    <!--@footer-->
+  </body>
+</html>
